@@ -1,0 +1,25 @@
+Routing is the most leading feature in the Sonic. In the routing system, we specify the request path, method and the middleware we want from `app/Config/routes.php` file. 
+
+An example route config:
+```php
+return static function (RouteCollector $routing) {
+    $routing->route('/', [Main::class, 'index']);
+
+    $routing->group('/book', function () use ($routing) {
+        $routing->get('', [BookMain::class, 'index']);
+        $routing->get('/details/([0-9]+)', [Details::class, 'index']);
+        $routing->post('/([0-9]+)', [Actions::class, 'add']);
+        $routing->delete('/([0-9]+)', [Actions::class, 'delete'], middleware: [Authenticate::class]);
+    });
+};
+```
+
+It will route these requests:
+
+| Path            | Handler           | Method | Middleware   |
+|-----------------|-------------------|--------|--------------|
+| /               | Main->index()     |        |              |
+| /book           | BookMain->index() | GET    |              |
+| /book/details/2 | Details->index()  | GET    |              |
+| /book/2         | Actions->add()    | POST   |              |
+| /book/2         | Actions->delete() | DELETE | Authenticate |
