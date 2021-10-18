@@ -16,3 +16,27 @@ return [
 ```
 
 In this example, a default PDO and a default Redis configuration values were set. Configuration values are trying to get from environment file first, otherwise the default values is using.
+
+On the handler, we can access the instance like this:
+```php
+$db = PDO::getInstance();
+echo $db->query("SELECT 2")->fetchColumn(0);
+```
+
+We can also set multiple database configuration options by naming the configurations.
+```php
+return [
+    'pdo.mars' => [
+        'pdo_dsn' => 'pgsql:dbname=mars;user=dual;password=1234'
+    ],
+    'pdo.mercury' => [
+        'pdo_dsn' => 'pgsql:dbname=mercury;user=dual;password=1234'
+    ],
+];
+```
+
+To switch instances by the configuration options, pass the name to the `getInstance()`:
+```php
+$db = PDO::getInstance("mercury");
+echo $db->query("SELECT 116")->fetchColumn(0);
+```
