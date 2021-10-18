@@ -1,1 +1,1 @@
-Welcome to the sonic wiki!
+Welcome to the Sonic wiki! For more information, navigate the side menu.
