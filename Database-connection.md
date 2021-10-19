@@ -37,13 +37,13 @@ return [
 
 To switch PDO instances by the configuration options, pass the name to the `getInstance()`:
 ```php
-$db = PDO::getInstance("mercury");
+$db = \Sonic\Database\PDO::getInstance("mercury");
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
 It also works with Redis instances:
 ```php
-$redis = Redis::getInstance("mercury");
+$redis = \Sonic\Database\Redis::getInstance("mercury");
 $redis->set("foo", "bar");
 echo $redis->get("foo");
 ```
