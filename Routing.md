@@ -18,7 +18,7 @@ It will route these requests:
 
 | Path            | Handler           | Method | Middleware   |
 |-----------------|-------------------|--------|--------------|
-| /               | Main->index()     |        |              |
+| /               | Main->index()     | _All_  |              |
 | /book           | BookMain->index() | GET    |              |
 | /book/details/2 | Details->index()  | GET    |              |
 | /book/2         | Actions->add()    | POST   |              |
