@@ -17,7 +17,7 @@ return [
 
 In this example, a default PDO and a default Redis configuration values were set. Configuration values are trying to get from environment file first, otherwise the default values is using.
 
-On the handler, we can access the instance like this:
+On the handler, we can access the PDO instance like this:
 ```php
 $db = PDO::getInstance();
 echo $db->query("SELECT current_database()")->fetchColumn(0);
@@ -35,8 +35,15 @@ return [
 ];
 ```
 
-To switch instances by the configuration options, pass the name to the `getInstance()`:
+To switch PDO instances by the configuration options, pass the name to the `getInstance()`:
 ```php
 $db = PDO::getInstance("mercury");
 echo $db->query("SELECT current_database()")->fetchColumn(0);
+```
+
+It also works with Redis instances:
+```php
+$redis = Redis::getInstance("mercury");
+$redis->set("foo", "bar");
+echo $redis->get("foo");
 ```
