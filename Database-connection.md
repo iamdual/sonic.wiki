@@ -19,7 +19,7 @@ In this example, a default PDO and a default Redis configuration values were set
 
 On the handler, we can access the PDO instance like this:
 ```php
-$db = PDO::getInstance();
+$db = \Sonic\Database\PDO::getInstance();
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
