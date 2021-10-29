@@ -11,6 +11,11 @@ return static function (RouteCollector $routing) {
         $routing->post('/([0-9]+)', [Actions::class, 'add']);
         $routing->delete('/([0-9]+)', [Actions::class, 'delete'], middleware: [Authenticate::class]);
     });
+
+    $routing->group('/user', function () use ($routing) {
+        $routing->get('/([0-9]+)', [Profile::class, 'details']);
+        $routing->post('/message/([0-9]+)', [Message::class, 'send']);
+    }, middleware: [Authenticate::class]);
 };
 ```
 _Please note that, route grouping is doesn't support more than one level nesting._
@@ -18,9 +23,11 @@ _Please note that, route grouping is doesn't support more than one level nesting
 In the above example, the routes matches and produces like that:
 
 | Path            | Handler           | Method | Middleware   |
-|-----------------|-------------------|--------|--------------|
-| /               | Main->index()     | _Any_  |              |
-| /book           | BookMain->index() | GET    |              |
-| /book/details/2 | Details->index()  | GET    |              |
-| /book/2         | Actions->add()    | POST   |              |
-| /book/2         | Actions->delete() | DELETE | Authenticate |
+|-----------------|--------------------|--------|--------------|
+| /               | Main->index()      | _Any_  |              |
+| /book           | BookMain->index()  | GET    |              |
+| /book/details/2 | Details->index()   | GET    |              |
+| /book/2         | Actions->add()     | POST   |              |
+| /book/2         | Actions->delete()  | DELETE | Authenticate |
+| /user/2         | Profile->details() | GET    | Authenticate |
+| /user/message/2 | Message->send()    | POST   | Authenticate |
