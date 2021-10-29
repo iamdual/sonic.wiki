@@ -1,4 +1,4 @@
-Routing is the most leading feature in the Sonic. In the routing system, we specify the request path, method and the middleware we want from `app/Config/routes.php` file. 
+In the routing system, we specify the request path, method and the middleware we want from `app/Config/routes.php` file. 
 
 An example route config:
 ```php
