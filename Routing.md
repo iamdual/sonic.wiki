@@ -23,3 +23,5 @@ It will route these requests:
 | /book/details/2 | Details->index()  | GET    |              |
 | /book/2         | Actions->add()    | POST   |              |
 | /book/2         | Actions->delete() | DELETE | Authenticate |
+
+Please note that, route grouping is doesn't support more than one level nesting.
