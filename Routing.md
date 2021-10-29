@@ -15,7 +15,7 @@ return static function (RouteCollector $routing) {
 ```
 _Please note that, route grouping is doesn't support more than one level nesting._
 
-It will route these requests:
+By the example in above, routes matches and produces like that:
 
 | Path            | Handler           | Method | Middleware   |
 |-----------------|-------------------|--------|--------------|
