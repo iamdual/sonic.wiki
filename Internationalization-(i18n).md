@@ -10,7 +10,7 @@ In the `app/Config/application.php` all the `i18n.*` parameters can configure th
 | Key          | Value type | Default value     |
 |--------------|------------|-------------------|
 | i18n.enabled | bool       | false             |
-| i18n.default | string     | _Client language_ |
+| i18n.default | string     |                   |
 | i18n.charset | string     | "UTF-8"           |
 | i18n.locales | array      | []                |
 | i18n.domains | array      | []                |
