@@ -13,7 +13,7 @@ cd PROJECT_NAME && rm -rf .git
 
 # Set-up
 
-Sonic needs [https://getcomposer.org/](Composer) to run.
+Sonic needs [Composer](https://getcomposer.org/) to run.
 ```bash
 composer install
 ```
