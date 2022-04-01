@@ -13,7 +13,7 @@ cd PROJECT_NAME && rm -rf .git
 
 # Set-up
 
-Sonic needs [Composer](https://getcomposer.org/) to run.
+Sonic needs [Composer](https://getcomposer.org/) to run. Just run the command below to initialize your project.
 ```bash
 composer install
 ```
