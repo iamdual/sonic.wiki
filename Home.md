@@ -1,1 +1,1 @@
-Welcome to the sonic wiki!
+[Get started](https://github.com/iamdual/sonic/wiki/Get-started) with Sonic.
