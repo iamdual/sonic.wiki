@@ -23,7 +23,7 @@ $db = \Sonic\Database\PDO::getInstance();
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
-We can also set multiple database configuration options by naming the configurations.
+We can also set multiple database configuration options by naming the configurations:
 ```php
 return [
     'pdo.mars' => [
