@@ -12,7 +12,7 @@ return [
 ];
 ```
 
-For the Redis, `app/Condif/redis.php` have to configured:
+For the Redis, `app/Condif/redis.php` have to be configured:
 ```php
 return [
     'default' => [
@@ -42,7 +42,7 @@ return [
 ];
 ```
 
-To switch PDO instances by the configuration options, pass the name to the `getInstance()`:
+To switch between PDO instances by the configuration options, just pass the name to the `getInstance()`:
 ```php
 $db = \Sonic\Database\PDO::getInstance("mercury");
 echo $db->query("SELECT current_database()")->fetchColumn(0);
