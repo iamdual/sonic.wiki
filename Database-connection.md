@@ -1,14 +1,21 @@
-PDO and Redis is the only supported interfaces on the Sonic. PDO can be used for PostgreSQL, MySQL, Oracle, SQL Server and SQLite. Databases can be configured from `app/Config/database.php` file.
+PDO and Redis is the only supported interfaces on the Sonic. PDO can be used for PostgreSQL, MySQL, Oracle, SQL Server and SQLite. 
 
+PDO supported database drivers are can be configured from `app/Config/pdo.php` file:
 ```php
 return [
-    'pdo.default' => [
-        'pdo_dsn' => getenv('DB_PDO_DSN') ?:
+    'default' => [
+        'pdo_dsn' => getenv('PGSQL_DSN') ?:
             'pgsql:host=localhost;port=5432;dbname=sonic;user=dual;password=1234',
-        'username' => getenv('DB_USERNAME') ?: null,
-        'password' => getenv('DB_PASSWORD') ?: null,
-    ],
-    'redis.default' => [
+        'username' => getenv('PGSQL_USERNAME') ?: null,
+        'password' => getenv('PGSQL_PASSWORD') ?: null,
+    ]
+];
+```
+
+For the Redis, `app/Condif/redis.php` have to configured:
+```php
+return [
+    'default' => [
         'address' => getenv('REDIS_ADDRESS') ?: '127.0.0.1',
         'port' => getenv('REDIS_PORT') ?: '6379',
     ]
@@ -23,13 +30,13 @@ $db = \Sonic\Database\PDO::getInstance();
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
-We can also set multiple database configuration options by naming the configurations:
+We can also set multiple PDO configuration options by the naming these configurations:
 ```php
 return [
-    'pdo.mars' => [
+    'mars' => [
         'pdo_dsn' => 'pgsql:dbname=mars;user=dual;password=1234'
     ],
-    'pdo.mercury' => [
+    'mercury' => [
         'pdo_dsn' => 'pgsql:dbname=mercury;user=dual;password=1234'
     ],
 ];
