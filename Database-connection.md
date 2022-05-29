@@ -12,7 +12,7 @@ return [
 ];
 ```
 
-For the Redis, `app/Condif/redis.php` have to be configured:
+For the Redis, `app/Config/redis.php` have to be configured:
 ```php
 return [
     'default' => [
