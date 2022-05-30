@@ -3,8 +3,24 @@ Sonic has a built-in internationalization (i18n) which is integrated with the ro
 ### How it's work
 Sonic i18n system is work with GNU gettext and its PHP extension. In the configuration options, you can set default language and supported languages.  Every request path will be checked which has a language code you specified if i18n is enabled. The first segment of the path will be assumed as a selected language code. i.e. for the `http://localhost/fr/about`, `fr` assuming as a language code, and `/about` as a request path.
 
-### How to configure
-In the `app/Config/i18n.php` all of parameters can be configure the internationalization.
+### Configuration file
+The `app/Config/i18n.php` file is contains all of parameters which is can be used to configure the internationalization.
+
+An example file:
+```php
+<?php
+return [
+    'enabled' => true,
+    'default' => 'en',
+    'languages' => ['en', 'fr', 'tr'],
+    'domains' => ['messages'],
+    'locales' => [
+        'en' => 'en_US.utf8',
+        'fr' => 'fr_FR.utf8',
+        'tr' => 'tr_TR.utf8'
+    ]
+];
+```
 
 ### Configuration options
 | Key       | Value type | Default value |
