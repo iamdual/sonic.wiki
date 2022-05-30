@@ -10,10 +10,17 @@ In the `app/Config/i18n.php` all of parameters can be configure the internationa
 | Key       | Value type | Default value |
 |-----------|------------|---------------|
 | enabled   | bool       | false         |
-| default   | string     |               |
+| default   | string     | ""            |
 | charset   | string     | "UTF-8"       |
 | locales   | array      | []            |
 | domains   | array      | []            |
 
-### How to translate
+### How to translate?
 In the `app/Locale` you can find the gettext files. To translate, you need to use a translation file (.po) editor software. The [Poedit](https://poedit.net/) is the most common software that you can use.
+
+### How to configure the environment?
+Your system has to be supported the locale which you like to translate. `locale -a` command will list all of your supported locales on the system. If you can't find your language in this list, send the command below, then restart your PHP server:
+```bash
+sudo locale-gen fr_FR.utf8
+sudo update-locale
+```
