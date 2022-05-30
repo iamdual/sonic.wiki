@@ -1,7 +1,7 @@
 Sonic has a built-in internationalization (i18n) which is integrated with the routing system.
 
 ### How it's work
-Sonic i18n system is work with GNU gettext and its PHP extension. In the configuration options, you can set default language and supported languages.  Every request path will be checked which has a language code you specified if i18n is enabled. The first segment of the path will be assumed as a selected language code. i.e. for the `http://localhost/fr/about`, `fr` assuming as a language code, and `/about` as a request path.
+Sonic i18n system is work with GNU gettext and its PHP extension. In the configuration options, you can set default language and supported languages.  Every request path will be checked which has a language code you specified if i18n is enabled. The first segment of the path will be assumed as a selected language code. i.e. for the `http://localhost/fr/about`, `fr` assuming as a language code, `fr_FR.utf8` locale, and `/about` as a request path.
 
 ### Configuration file
 The `app/Config/i18n.php` file is contains all of parameters which is can be used to configure the internationalization.
