@@ -5,10 +5,9 @@ Sonic i18n system is work with GNU gettext and its PHP extension. In the configu
 
 ### Configuration file
 The `app/Config/i18n.php` file is contains all of parameters which is can be used to configure the internationalization.
-
-An example file:
 ```php
 <?php
+// An example configuration
 return [
     'enabled' => true,
     'default' => 'en',
