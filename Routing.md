@@ -22,7 +22,7 @@ _Please note that, the route grouping isn't support group nesting more than one 
 
 By the above example if we would visualize the routes, it would be like that:
 
-| Path            | Handler           | Method | Middleware   |
+| Path            | Handler            | Method | Middleware(s) |
 |-----------------|--------------------|--------|--------------|
 | /               | Main->index()      | _Any_  |              |
 | /book           | BookMain->index()  | GET    |              |
