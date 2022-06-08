@@ -35,7 +35,6 @@ In the `app/Locale` you can find the gettext files. To translate, you need to us
 ### How to configure the environment?
 Your system has to be supported the locale which you like to translate. `locale -a` command will list all of your supported locales on the system. If you can't find your language in this list, send the command below, then restart your PHP server:
 ```bash
-sudo locale-gen <locale-to-install>
 sudo locale-gen fr_FR.utf8
 sudo update-locale
 ```
