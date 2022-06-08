@@ -22,7 +22,7 @@ return [
 ];
 ```
 
-In the example above, a default PDO and a default Redis configuration values were set, and the configuration values are trying to get from environment file first, otherwise the default values are using.
+In the example above, default configuration parameters for PDO and Redis were initialized, and the configuration values are trying to get it from environment file first, otherwise the default values are using.
 
 On a handler, we can access the PDO instance like this:
 ```php
