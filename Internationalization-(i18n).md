@@ -8,7 +8,7 @@ The `app/Config/i18n.php` file is contains all of parameters which is can be use
 ```php
 <?php // An example configuration
 return [
-    'enabled' => true,
+    'enabled' => true, // make sure it's set to true
     'default' => 'en',
     'languages' => ['en', 'fr', 'tr'],
     'domains' => ['messages'],
