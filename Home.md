@@ -4,5 +4,5 @@ Sonic currently doesn't have a stable version. You can create new project based 
 Sonic needs [Composer](https://getcomposer.org/) to run. Just run the command below to initialize your project.
 
 ```
-composer create-project iamdual/sonic -s dev PROJECT_NAME
+composer create-project iamdual/sonic YOUR_PROJECT_NAME
 ```
