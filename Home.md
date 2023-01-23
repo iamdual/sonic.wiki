@@ -4,3 +4,6 @@ Sonic needs [Composer](https://getcomposer.org/) to run. Just run the command be
 ```
 composer create-project iamdual/sonic YOUR_PROJECT_NAME
 ```
+
+### Need support?
+Currently this Wiki doesn't have rich examples. Please [create an issue](https://github.com/iamdual/sonic/issues) to asking for questions.
