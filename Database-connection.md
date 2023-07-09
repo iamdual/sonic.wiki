@@ -26,7 +26,7 @@ In the example above, default configuration parameters for PDO and Redis were in
 
 On a handler, we can access the PDO instance like this:
 ```php
-$db = \Sonic\Database\PDO::getInstance();
+$db = \Sonic\Database\DB::getInstance();
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
@@ -44,7 +44,7 @@ return [
 
 To switch between PDO instances by the configuration options, just pass the name to the `getInstance()`:
 ```php
-$db = \Sonic\Database\PDO::getInstance("mercury");
+$db = \Sonic\Database\DB::getInstance("mercury");
 echo $db->query("SELECT current_database()")->fetchColumn(0);
 ```
 
