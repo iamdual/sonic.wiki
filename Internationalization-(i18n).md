@@ -25,7 +25,6 @@ return [
 |-----------|------------|-----------------|
 | enabled   | bool       | `false`         |
 | default   | string     | `""`            |
-| charset   | string     | `"UTF-8"`       |
 | languages | array      | `[]`            |
 | domains   | array      | `[]`            |
 | locales   | array      | `[]`            |
