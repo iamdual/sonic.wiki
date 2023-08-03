@@ -11,12 +11,12 @@ return [
     'enabled' => true, // make sure it's set to true
     'default' => 'en',
     'languages' => ['en', 'fr', 'tr'],
-    'domains' => ['messages'],
     'locales' => [
         'en' => 'en_US.utf8',
         'fr' => 'fr_FR.utf8',
         'tr' => 'tr_TR.utf8'
-    ]
+    ],
+    'domains' => ['messages'],
 ];
 ```
 
@@ -26,8 +26,8 @@ return [
 | enabled   | bool       | `false`         |
 | default   | string     | `""`            |
 | languages | array      | `[]`            |
-| domains   | array      | `[]`            |
 | locales   | array      | `[]`            |
+| domains   | array      | `[]`            |
 
 ### How to translate?
 In the `app/Locale` you can find the gettext files. To translate, you need to use a translation file (.po) editor software. The [Poedit](https://poedit.net/) is the most common software that you can use.
