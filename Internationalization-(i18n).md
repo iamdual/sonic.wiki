@@ -23,11 +23,11 @@ return [
 ### Configuration options
 | Key       | Value type | Default value   | Description                                                         |
 |-----------|------------|-----------------|---------------------------------------------------------------------|
-| enabled   | bool       | `false`         |  |
-| default   | string     | `""`            |  |
-| languages | array      | `[]`            |  |
-| locales   | array      | `[]`            |  |
-| domains   | array      | `[]`            |  |
+| enabled   | bool       | `false`         | Enable Sonic's internationalization support.  |
+| default   | string     | `""`            | Default language code. |
+| languages | array      | `[]`            | Supported language codes. |
+| locales   | array      | `[]`            | Gettext locales. Must match with the language code. |
+| domains   | array      | `[]`            | Gettext domain names. |
 
 ### How to translate?
 In the `app/Locale` you can find the gettext files. To translate, you need to use a translation file (.po) editor software. The [Poedit](https://poedit.net/) is the most common software that you can use.
