@@ -52,8 +52,13 @@ There are three languages that have been set via their language codes (en, fr, a
 The gettext files can be found in the `app/Locale` directory. To perform translations, you need to use a translation file (.po) editor software. [Poedit](https://poedit.net/) is the most common software that you can use for this purpose.
 
 ### How to configure the environment?
+If your desired locale for translation is not supported, you can check the list of all supported locales on the system using the command `locale -a`. If you can't find your language in this list, you can try running the following command and then restart your PHP server:
+
+
+
 Your system has to be supported the locale which you like to translate. `locale -a` command will list all of your supported locales on the system. If you can't find your language in this list, send the command below, then restart your PHP server:
 ```bash
 sudo locale-gen fr_FR.utf8
 sudo update-locale
 ```
+After adding the locale, you should be able to use it for translations.
