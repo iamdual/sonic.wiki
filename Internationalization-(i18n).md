@@ -29,6 +29,24 @@ return [
 | locales   | array      | `[]`            | Gettext locales. Must match with the language code. |
 | domains   | array      | `[]`            | Gettext domain names. |
 
+### Directory struct
+```bash
+app/
+├─ Locale/
+│  ├─ en/
+│  │  ├─ LC_MESSAGES/
+│  │  │  ├─ messages.po
+│  │  │  ├─ messages.mo
+│  ├─ fr/
+│  │  ├─ LC_MESSAGES/
+│  │  │  ├─ messages.po
+│  │  │  ├─ messages.mo
+│  ├─ tr/
+│  │  ├─ LC_MESSAGES/
+│  │  │  ├─ messages.po
+│  │  │  ├─ messages.mo
+```
+
 ### How to translate?
 In the `app/Locale` you can find the gettext files. To translate, you need to use a translation file (.po) editor software. The [Poedit](https://poedit.net/) is the most common software that you can use.
 
