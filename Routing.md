@@ -20,7 +20,7 @@ return static function (RouteCollector $routing) {
 ```
 _⚠️ Please note that route grouping doesn't support group nesting more than one level._
 
-By the above example if we would visualize the routes, it would be like that:
+Based on the above example, if we were to visualize the routes, it would look like this:
 
 | Path            | Handler            | Method | Middleware(s)|
 |-----------------|--------------------|--------|--------------|
