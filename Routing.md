@@ -18,7 +18,7 @@ return static function (RouteCollector $routing) {
     }, middleware: [Authenticate::class]);
 };
 ```
-_⚠️ Please note that, the route grouping isn't support for group nesting more than one level._
+_⚠️ Please note that route grouping doesn't support group nesting more than one level._
 
 By the above example if we would visualize the routes, it would be like that:
 
