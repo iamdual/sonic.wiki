@@ -1,7 +1,7 @@
 Sonic has a built-in internationalization (i18n) which is integrated with the routing system.
 
 ### How it's work
-Sonic i18n system is work with GNU gettext and its PHP extension. In the configuration options, you can set default language and supported languages.  Every request path will be checked which has a language code you specified if i18n is enabled. The first segment of the path will be assumed as a selected language code. i.e. for the `http://localhost/fr/about`, `fr` assuming as a language code, `fr_FR.utf8` as a locale, and `/about` as a request path.
+The Sonic i18n system works with GNU gettext and its PHP extension. In the configuration options, you can set the default language and supported languages. For every request path, if i18n is enabled, it will be checked for the specified language code. The first segment of the path will be assumed to be the selected language code. For example, for `http://localhost/fr/about`, `fr` is assumed to be the language code, `fr_FR.utf8` as the locale, and `/about` as the request path.
 
 ### Configuration file
 The `app/Config/i18n.php` file is contains all of parameters which is can be used to configure the internationalization.
@@ -46,7 +46,7 @@ app/
 │  │  │  ├─ messages.po
 │  │  │  ├─ messages.mo
 ```
-"There are three languages that have been set via their language codes (en, fr, and tr). Each language has an "LC_MESSAGES" directory, and this directory contains .po and .mo files that are named after the domain (i.e. messages)."
+There are three languages that have been set via their language codes (en, fr, and tr). Each language has an "LC_MESSAGES" directory, and this directory contains .po and .mo files that are named after the domain (i.e. messages).
 
 ### How to translate?
 In the `app/Locale` you can find the gettext files. To translate, you need to use a translation file (.po) editor software. The [Poedit](https://poedit.net/) is the most common software that you can use.
