@@ -50,7 +50,7 @@ echo $db->query("SELECT current_database()")->fetchColumn(0);
 
 It also works with Redis instances:
 ```php
-$redis = \Sonic\Connection\DB::getInstance("mercury");
+$redis = \Sonic\Connection\Redis::getInstance("mercury");
 $redis->set("foo", "bar");
 echo $redis->get("foo");
 ```
