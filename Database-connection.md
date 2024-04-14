@@ -4,8 +4,7 @@ PDO supported database drivers are can be configured from `app/Config/pdo.php` f
 ```php
 return [
     'default' => [
-        'pdo_dsn' => getenv('PGSQL_DSN') ?:
-            'pgsql:host=localhost;port=5432;dbname=sonic;user=dual;password=1234',
+        'dsn' => getenv('PGSQL_DSN') ?: 'pgsql:host=localhost;port=5432;dbname=sonic;user=dual;password=1234',
         'username' => null,
         'password' => null,
     ]
@@ -44,13 +43,13 @@ return [
 
 To switch between PDO instances by the configuration options, just pass the name to the `getInstance()`:
 ```php
-$db = \Sonic\Connection\DB::getInstance("mercury");
-echo $db->query("SELECT current_database()")->fetchColumn(0);
+$db = \Sonic\Connection\DB::getInstance('mercury');
+echo $db->query('SELECT current_database()')->fetchColumn(0);
 ```
 
 It also works with Redis instances:
 ```php
-$redis = \Sonic\Connection\Redis::getInstance("mercury");
-$redis->set("foo", "bar");
-echo $redis->get("foo");
+$redis = \Sonic\Connection\Redis::getInstance('mercury');
+$redis->set('foo', 'bar');
+echo $redis->get('foo');
 ```
