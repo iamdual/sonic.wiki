@@ -33,10 +33,10 @@ We can also set multiple PDO configuration options by the naming these configura
 ```php
 return [
     'mars' => [
-        'pdo_dsn' => 'pgsql:dbname=mars;user=dual;password=1234'
+        'dsn' => 'pgsql:dbname=mars;user=dual;password=1234'
     ],
     'mercury' => [
-        'pdo_dsn' => 'pgsql:dbname=mercury;user=dual;password=1234'
+        'dsn' => 'pgsql:dbname=mercury;user=dual;password=1234'
     ],
 ];
 ```
