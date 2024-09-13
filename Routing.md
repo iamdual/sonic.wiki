@@ -14,7 +14,6 @@ return static function (RouteCollector $routing) {
 
     $routing->group('/user', function () use ($routing) {
         $routing->get('/([0-9]+)', [Profile::class, 'details']);
-        $routing->post('/message/([0-9]+)', [Message::class, 'send']);
         $routing->group('/message', function () use ($routing) {
             $routing->post('/([0-9]+)', [Message::class, 'send']);
         });
