@@ -1,4 +1,4 @@
-PDO and Redis is the only supported database interfaces on the Sonic. PDO can be used for PostgreSQL, MySQL, Oracle, SQL Server and SQLite. 
+[PDO](https://www.php.net/manual/en/book.pdo.php) and [Redis](https://pecl.php.net/package/redis) is the only supported database interfaces on the Sonic. PDO can be used for PostgreSQL, MySQL, Oracle, SQL Server and SQLite. 
 
 PDO supported database drivers are can be configured from `app/Config/pdo.php` file:
 ```php
